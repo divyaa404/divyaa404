@@ -31,7 +31,7 @@
   <!-- COLUMN 1: ALL-TIME CONTRIBUTIONS -->
   <rect x="108" y="16" width="8" height="4" fill="#39D353"/>
   <text x="112" y="38" class="lbl">ALL-TIME CONTRIBUTIONS</text>
-  <text x="112" y="78" class="val" filter="url(#neonPulse)">374</text>
+  <text x="112" y="78" class="val" filter="url(#neonPulse)">512</text>
   <text x="112" y="102" class="subtag">[COMMITS + PRs + ISSUES]</text>
 
   <!-- COLUMN 2: PULL REQUESTS -->
@@ -49,7 +49,7 @@
   <!-- COLUMN 4: BEST STREAK -->
   <rect x="783" y="16" width="8" height="4" fill="#39D353"/>
   <text x="787" y="38" class="lbl">BEST STREAK</text>
-  <text x="787" y="78" class="val" filter="url(#neonPulse)">7d</text>
+  <text x="787" y="78" class="val" filter="url(#neonPulse)">11d</text>
   <text x="787" y="102" class="subtag">[ACTIVE DAYS]</text>
 
   <!-- Corner pixels -->
