@@ -18,14 +18,20 @@
 </p>
 
 
-<p align="center">
-  <a href="https://github.com/divyaa404">
-    <img src="https://github-readme-stats-fast.vercel.app/api?username=divyaa404&show_icons=true&include_all_commits=true&count_private=true&bg_color=161B22&border_color=30363D&title_color=39D353&text_color=F0F6FC&icon_color=39D353&border_radius=8" width="32%" height="175" alt="GitHub Stats" />
-  </a>
-  <a href="https://streak-stats.demolab.com/?user=divyaa404&background=161B22&border=30363D&stroke=39D353&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=9BA3AE&dates=9BA3AE&border_radius=8">
-    <img src="https://streak-stats.demolab.com/?user=divyaa404&background=161B22&border=30363D&stroke=39D353&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=9BA3AE&dates=9BA3AE&border_radius=8" width="32%" height="175" alt="Contribution Streak" />
-  </a>
-</p>
+<table width="96%" align="center" cellpadding="10" cellspacing="0">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://github.com/divyaa404">
+        <img src="https://github-readme-stats-fast.vercel.app/api?username=divyaa404&show_icons=true&include_all_commits=true&count_private=true&bg_color=161B22&border_color=30363D&title_color=39D353&text_color=F0F6FC&icon_color=39D353&border_radius=8" width="100%" alt="GitHub Stats" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://streak-stats.demolab.com/?user=divyaa404&background=161B22&border=30363D&stroke=39D353&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=9BA3AE&dates=9BA3AE&border_radius=8">
+        <img src="https://streak-stats.demolab.com/?user=divyaa404&background=161B22&border=30363D&stroke=39D353&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=F0F6FC&currStreakLabel=39D353&sideLabels=9BA3AE&dates=9BA3AE&border_radius=8" width="100%" alt="Contribution Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 
 <br/>
@@ -67,7 +73,7 @@
       </a>
       <p align="left">
         <b><a href="https://github.com/divyaa404/HackNext">HackNext</a></b><br />
-        <sub>An offline-capable, self-hostable hackathon platform for team formation, project submissions, rubric-based jury scoring, normalized leaderboards, community voting, and verifiable certificates.</sub><br />
+        <sub>HackNext is an offline-first, self-hostable hackathon platform for teams, submissions, jury evaluation, Z-score normalization, voting, and verifiable certificates.</sub><br />
         <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>Tailwind CSS</code> &nbsp;<code>PostgreSQL</code>
       </p>
     </td>
@@ -78,7 +84,7 @@
       </a>
       <p align="left">
         <b><a href="https://github.com/divyaa404/SYNDEO">SYNDEO</a></b><br />
-        <sub>A privacy-first personal data workspace that turns documents into searchable, evidence-linked memory for grounded answers, form autofill, and selective sharing.</sub><br />
+        <sub>SYNDEO is a user-controlled personal data layer that turns scattered documents into evidence-linked memory for asking questions, autofilling forms, and selectively sharing data.</sub><br />
         <code>TypeScript</code> &nbsp;<code>Next.js</code> &nbsp;<code>FastAPI</code> &nbsp;<code>Vector Memory</code>
       </p>
     </td>
@@ -92,73 +98,78 @@
   <img src="./assets/section-tech.svg" width="100%" alt="> TECH_STACK" />
 </p>
 
-<p align="center"><b>Tools for turning ideas into real-world systems</b><br/>
-<sub>From low-level programming and intelligent applications to deployment, data, and edge devices.</sub></p>
-
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <b>&gt; LANGUAGES</b><br/><sub>The building blocks</sub><br/><br/>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+      <b>⚡ Languages</b><br/><br/>
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
     </td>
     <td width="50%" valign="top">
-      <b>&gt; WEB EXPERIENCES</b><br/><sub>Interfaces and product UI</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>&gt; BACKENDS &amp; MOBILE</b><br/><sub>APIs, services, and apps</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-    </td>
-    <td width="50%" valign="top">
-      <b>&gt; DATA &amp; INTELLIGENCE</b><br/><sub>Storage, analytics, and computer vision</sub><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-      <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit Learn" />
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
-      <img src="https://img.shields.io/badge/Matplotlib-FFFFFF?style=for-the-badge&logo=matplotlib&logoColor=black" alt="Matplotlib" />
+      <b>🎨 Web &amp; UI</b><br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>&gt; CLOUD &amp; DELIVERY</b><br/><sub>Deploy, automate, and collaborate</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
-      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-      <img src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white" alt="Heroku" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <b>🧩 Backend &amp; Mobile</b><br/><br/>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
     </td>
     <td width="50%" valign="top">
-      <b>&gt; EDGE &amp; CREATIVE TOOLS</b><br/><sub>Hardware, testing, and design workflow</sub><br/><br/>
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
-      <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
-      <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-      <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-      <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
+      <b>🗄️ Databases</b><br/><br/>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🤖 Data &amp; Computer Vision</b><br/><br/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit Learn" />
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/Matplotlib-FFFFFF?style=flat-square&logo=matplotlib&logoColor=black" alt="Matplotlib" />
+    </td>
+    <td width="50%" valign="top">
+      <b>☁️ Cloud &amp; Deployment</b><br/><br/>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+      <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Netlify" />
+      <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=heroku&logoColor=white" alt="Heroku" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🛠️ Developer Tools</b><br/><br/>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
+      <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+    </td>
+    <td width="50%" valign="top">
+      <b>🧠 Edge &amp; Creative</b><br/><br/>
+      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+      <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" />
+      <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+      <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+      <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop" />
     </td>
   </tr>
 </table>
