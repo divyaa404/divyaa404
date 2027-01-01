@@ -244,5 +244,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer-terminal.svg" width="100%" alt="Terminal Session Complete.." />
+  <img src="./assets/footer-terminal.svg" width="100%" alt="Terminal Session Complete" />
 </p>
